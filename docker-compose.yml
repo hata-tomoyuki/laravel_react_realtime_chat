@@ -1,6 +1,8 @@
 services:
   app:
     build: ./infra/php
+    ports:
+      - "8000:8000"
     volumes:
       - ./src:/data
 
