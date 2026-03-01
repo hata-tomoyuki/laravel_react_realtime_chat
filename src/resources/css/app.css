@@ -1,3 +1,24 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+@plugin "daisyui" {
+    themes: light --default, dark --prefersdark;
+    logs: true;
+    prefix: "";
+}
+
+@theme {
+    --font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+}
+
+#app {
+    height: 100vh;
+}
+
+.conversation-item .avatar.avatar-online::before,
+.conversation-item .avatar.avatar-offline::before  {
+    width: 8px;
+    height: 8px;
+    top: 1%;
+    right: 1%;
+    outline-width: 1px;
+}
